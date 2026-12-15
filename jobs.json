@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-15",
-  "finishedAt": "2026-12-15T09:48:08+00:00",
+  "finishedAt": "2026-12-15T09:49:19+00:00",
   "complete": [
     "aqr",
     "binance",
@@ -14,7 +14,6 @@
     "okx",
     "pimco",
     "point72",
-    "prudential",
     "squarepointcapital",
     "wellington"
   ],
@@ -241,7 +240,7 @@
       "url": "https://prudential.wd3.myworkdayjobs.com/prudential/job/Hong-Kong/Actuarial-Internship--July---December-2027-_26110361",
       "deadline": null,
       "checkedAt": "2026-12-15",
-      "status": "open"
+      "status": "uncertain"
     }
   ]
 }
