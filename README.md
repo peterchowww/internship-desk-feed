@@ -2,13 +2,15 @@
 
 [瀏覽金融及區塊鏈實習](https://internship-desk-pc-2026.gabledseahorse1.chatgpt.site/)
 
-GitHub Actions 按香港時間每日中午 12 時啟動 Python，從僱主公開招聘系統讀取資料。排程可能延遲。網站保留原有收藏及已核實的職位說明。職位可能提早截止，請以僱主官網為準。
+只有管理員確認後，GitHub Actions 才會執行 Python，從僱主公開招聘系統讀取資料。網站保留原有收藏及已核實的職位說明。職位可能提早截止，請以僱主官網為準。
 
 ## 如何使用
 
-- 在 Actions → Refresh internships → Run workflow 可手動更新。日常執行不需 GPT、API 金鑰或自己的電腦。
-- 在 GitHub Desktop 先按 Fetch origin，再按 Pull origin 取得雲端最新提交。用 History 查看每天的 jobs.json 變更。
+- 打開 [Refresh internships](https://github.com/peterchowww/internship-desk-feed/actions/workflows/refresh.yml)，按 Run workflow，選 main，勾選「確認搜尋並更新公開網站職位」，再按 Run workflow。沒有定時或推送觸發。執行不需 GPT 或自行建立 API 金鑰。
+- 在 GitHub Desktop 先按 Fetch origin，再按 Pull origin 取得雲端最新提交。用 History 查看每次的 jobs.json 變更。
 - 在終端執行 `python3 -m unittest -v` 測試規則，再用 `python3 update.py` 產生資料。建議使用 Python 3.11 或以上。
+
+jobs.json 是測試及上一次查詢的資料。只有確認執行後才會寫入 published.json，網站會在下次讀取時載入，快取可能需約 15 分鐘才更新。
 
 ## 收錄範圍
 
