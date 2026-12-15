@@ -1,17 +1,19 @@
 {
   "version": 1,
   "updatedAt": "2026-12-15",
-  "finishedAt": "2026-12-15T10:25:50+00:00",
+  "finishedAt": "2026-12-15T10:26:51+00:00",
   "complete": [
     "aqr",
     "binance",
     "bybit",
     "capstoneinvestmentadvisors",
     "galaxydigitalservices",
+    "ing",
     "jpm",
     "mizuhogroup",
     "okx",
     "point72",
+    "prudential",
     "squarepointcapital"
   ],
   "jobs": [
@@ -54,6 +56,20 @@
       "function": "區塊鏈技術",
       "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101",
       "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "ing:REQ-10124765",
+      "company": "ING",
+      "title": "Intern, Finance Beijing",
+      "cities": [
+        "北京"
+      ],
+      "category": "金融",
+      "function": "財務及審計",
+      "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Beijing/Intern--Finance-Beijing_REQ-10124765",
+      "deadline": "2026-12-19",
       "checkedAt": "2026-12-15",
       "status": "open"
     },
@@ -237,7 +253,7 @@
       "url": "https://prudential.wd3.myworkdayjobs.com/prudential/job/Hong-Kong/Actuarial-Internship--July---December-2027-_26110361",
       "deadline": null,
       "checkedAt": "2026-12-15",
-      "status": "uncertain"
+      "status": "open"
     }
   ]
 }
