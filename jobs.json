@@ -1,21 +1,18 @@
 {
   "version": 1,
   "updatedAt": "2026-12-15",
-  "finishedAt": "2026-12-15T09:49:19+00:00",
+  "finishedAt": "2026-12-15T10:25:50+00:00",
   "complete": [
     "aqr",
     "binance",
     "bybit",
     "capstoneinvestmentadvisors",
     "galaxydigitalservices",
-    "jainglobal",
     "jpm",
     "mizuhogroup",
     "okx",
-    "pimco",
     "point72",
-    "squarepointcapital",
-    "wellington"
+    "squarepointcapital"
   ],
   "jobs": [
     {
@@ -72,7 +69,7 @@
       "url": "https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite/job/Hong-Kong-Office/APAC-Quant-Research-Intern_JR100553-2",
       "deadline": null,
       "checkedAt": "2026-12-15",
-      "status": "open"
+      "status": "uncertain"
     },
     {
       "id": "jpm:210761711",

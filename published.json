@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-15",
+  "finishedAt": "2026-12-15T10:25:50+00:00",
+  "complete": [
+    "aqr",
+    "binance",
+    "bybit",
+    "capstoneinvestmentadvisors",
+    "galaxydigitalservices",
+    "jpm",
+    "mizuhogroup",
+    "okx",
+    "point72",
+    "squarepointcapital"
+  ],
+  "jobs": [
+    {
+      "id": "bybit:5057154101",
+      "company": "Bybit",
+      "title": "Backend and AI Agent Development Intern",
+      "cities": [
+        "香港"
+      ],
+      "category": "區塊鏈",
+      "function": "區塊鏈技術",
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5057154101",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "bybit:5072032101",
+      "company": "Bybit",
+      "title": "Test Development Engineer Intern / 测试实习生 - Fiat",
+      "cities": [
+        "香港"
+      ],
+      "category": "區塊鏈",
+      "function": "區塊鏈技術",
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5072032101",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "bybit:5078871101",
+      "company": "Bybit",
+      "title": "Test Development Engineer Intern - Trading Engine",
+      "cities": [
+        "香港"
+      ],
+      "category": "區塊鏈",
+      "function": "區塊鏈技術",
+      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5078871101",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "jainglobal:JR100553",
+      "company": "Jain Global",
+      "title": "APAC Research Intern",
+      "cities": [
+        "香港"
+      ],
+      "category": "金融",
+      "function": "證券研究",
+      "url": "https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite/job/Hong-Kong-Office/APAC-Quant-Research-Intern_JR100553-2",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "uncertain"
+    },
+    {
+      "id": "jpm:210761711",
+      "company": "J.P. Morgan",
+      "title": "2027 China Seasonal Internship Program - Global Corporate Banking",
+      "cities": [
+        "中國大陸"
+      ],
+      "category": "金融",
+      "function": "銀行及投資",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210761711",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "jpm:210761731",
+      "company": "J.P. Morgan",
+      "title": "2027 China Seasonal Internship Program - Payments",
+      "cities": [
+        "中國大陸"
+      ],
+      "category": "金融",
+      "function": "環球市場及營運",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210761731",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "jpm:210774659",
+      "company": "J.P. Morgan",
+      "title": "2027 China Seasonal Internship Program - Asset Management - Research Analyst",
+      "cities": [
+        "上海"
+      ],
+      "category": "金融",
+      "function": "銀行及投資",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774659",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "jpm:210774661",
+      "company": "J.P. Morgan",
+      "title": "2027 China Seasonal Internship Program - Asset Management - Business Analyst",
+      "cities": [
+        "上海"
+      ],
+      "category": "金融",
+      "function": "銀行及投資",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774661",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "mizuhogroup:JR100507",
+      "company": "Mizuho Securities",
+      "title": "2027 Summer Internship Program, Risk Management (Market Risk) - Hong Kong",
+      "cities": [
+        "香港"
+      ],
+      "category": "金融",
+      "function": "風險及合規",
+      "url": "https://mizuhogroup.wd102.myworkdayjobs.com/External/job/Hong-Kong/XMLNAME-2027-Summer-Internship-Program--Risk-Management--Market-Risk----Hong-Kong_JR100507",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "mizuhogroup:JR100508",
+      "company": "Mizuho Securities",
+      "title": "2027 Summer Internship Program, Equities - Hong Kong",
+      "cities": [
+        "香港"
+      ],
+      "category": "金融",
+      "function": "銀行及投資",
+      "url": "https://mizuhogroup.wd102.myworkdayjobs.com/External/job/Hong-Kong/XMLNAME-2027-Summer-Internship-Program--Equities---Hong-Kong_JR100508",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "mizuhogroup:JR100510",
+      "company": "Mizuho Securities",
+      "title": "2027 Summer Internship Program, Equity Capital Markets / Corporate Finance - Hong Kong",
+      "cities": [
+        "香港"
+      ],
+      "category": "金融",
+      "function": "財務及審計",
+      "url": "https://mizuhogroup.wd102.myworkdayjobs.com/External/job/Hong-Kong/XMLNAME-2027-Summer-Internship-Program--Equity-Capital-Markets---Corporate-Finance---Hong-Kong_JR100510",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "mizuhogroup:JR100513",
+      "company": "Mizuho Securities",
+      "title": "2027 Summer Internship Program, Debt Capital Markets - Hong Kong",
+      "cities": [
+        "香港"
+      ],
+      "category": "金融",
+      "function": "銀行及投資",
+      "url": "https://mizuhogroup.wd102.myworkdayjobs.com/External/job/Hong-Kong/XMLNAME-2027-Summer-Internship-Program--Debt-Capital-Markets---Hong-Kong_JR100513",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "point72:8878966002",
+      "company": "Point72",
+      "title": "Corporate Access Intern",
+      "cities": [
+        "香港"
+      ],
+      "category": "金融",
+      "function": "證券研究",
+      "url": "https://boards.greenhouse.io/point72/jobs/8878966002",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "point72:8899750002",
+      "company": "Point72",
+      "title": "Long/Short Equity Support Research Intern, Hong Kong",
+      "cities": [
+        "香港"
+      ],
+      "category": "金融",
+      "function": "銀行及投資",
+      "url": "https://boards.greenhouse.io/point72/jobs/8899750002",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "point72:8931689002",
+      "company": "Point72",
+      "title": "2027 Asia Summer Internship - Investment Services",
+      "cities": [
+        "香港"
+      ],
+      "category": "金融",
+      "function": "銀行及投資",
+      "url": "https://boards.greenhouse.io/point72/jobs/8931689002",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "open"
+    },
+    {
+      "id": "prudential:26110361",
+      "company": "Prudential",
+      "title": "Actuarial Internship (July - December 2027)",
+      "cities": [
+        "香港"
+      ],
+      "category": "金融",
+      "function": "精算",
+      "url": "https://prudential.wd3.myworkdayjobs.com/prudential/job/Hong-Kong/Actuarial-Internship--July---December-2027-_26110361",
+      "deadline": null,
+      "checkedAt": "2026-12-15",
+      "status": "uncertain"
+    }
+  ]
+}
